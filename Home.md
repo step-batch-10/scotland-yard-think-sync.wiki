@@ -1,3 +1,9 @@
-Welcome to the scotland-yard-think-sync wiki!
+<div align="center">
 
-<img src="./images/detectiveLogo.png" alt="Main Flow" width="600" style="border-radius: 12px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);" />
+# 🕵️ Welcome to **SCOTLAND YARD**
+
+### 🔍 _Think Sync_
+
+<img src="./images/detectiveLogo.png" alt="Detective Logo" width="500" style="margin-top: 20px; border-radius: 16px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);" />
+
+</div>
