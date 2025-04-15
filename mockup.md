@@ -1,4 +1,4 @@
-# Mock ups
+# Mockups
 
 ## Landing page
 
