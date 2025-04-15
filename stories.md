@@ -6,7 +6,7 @@
 
 ---
 
-## 🏠 Main Page (Lobby)
+## 🏠 Main Lobby
 
 ### 🔐 Log In
 
@@ -16,8 +16,7 @@ I want to log into the game using a unique username,
 So that I can host or join a game.
 ```
 
-- If the username is **new**, start a fresh session.
-- If the username already exists, **rejoin** the ongoing session.
+- If the player is **not logged in**, prompt them to log in.
 
 ---
 
@@ -31,18 +30,17 @@ I want to host a game,
 So that I can play with my friends.
 ```
 
-- Once logged in, clicking **Host Game** creates a private room.
-- Display a unique **Room ID**.
+- Allow the player to create a game room.
 
 ### 📤 Share Room ID
 
 ```
-As the host,
+As a host,
 I want to share the room ID,
-So that others can join my session.
+So that others can join the game session.
 ```
 
-- Optional: Set player count and rules before starting.
+- Share the room ID with other players to join.
 
 ---
 
@@ -52,13 +50,11 @@ So that others can join my session.
 
 ```
 As a player,
-I want to join a game using a Room ID,
-So that I can get into a session quickly.
+I want to join an existing game session using a room ID,
+So that I can quickly get into a game without creating a new one.
 ```
 
-- If the Room ID is **valid**, join the game.
-- If the Room ID is **invalid**, show an error message.
-- If the room is **full**, inform the player and allow re-entry.
+- Join a game using a valid room ID.
 
 ---
 
@@ -67,12 +63,11 @@ So that I can get into a session quickly.
 ```
 As a player,
 I want to know my role,
-So that I can plan my strategy.
+So that I can strategize how to play the game.
 ```
 
-- One player is randomly assigned as **Mr. X**.
-- Others become **Detectives**.
-- Notify all players of their roles.
+- Randomly assign one player as **Mr. X**.
+- Assign remaining players as **Detectives**.
 
 ```
 As a player,
@@ -80,117 +75,102 @@ I want to be notified of all the roles after they are assigned,
 So that I know who is playing as which character.
 ```
 
+- Notify all players of their roles.
+
 ---
 
 ## 🎫 Distribute Tickets
 
 ```
 As a player,
-I want to receive tickets based on my role,
-So that I can play the game.
+I want to receive the tickets based on my assigned role,
+So I can have resources to play.
 ```
 
-- **Mr. X** gets: Taxi, Bus, Underground, Secret, Double Move.
-- **Detectives** get: Taxi, Bus, Underground.
+- Distribute appropriate tickets based on role:
+  - **Mr. X**: Taxi, Bus, Underground, Secret, Double Move.
+  - **Detectives**: Taxi, Bus, Underground.
 
 ---
 
-## 📍 Starting Positions
+## 📍 Assign Starting Positions
 
 ```
 As a player,
 I want to be assigned a starting position,
-So I can begin the game.
+So that I can start playing.
 ```
 
-- Random or strategic assignment of starting points.
+- Assign random or strategic starting positions to each player.
 
 ---
 
-## 🎮 Game Interface & Interactions
+## 🎮 Player Interaction (Game Page)
 
 ### 🔦 Turn Indicator
 
 ```
 As a player,
-I want to know whose turn it is,
-So that I don't miss mine
-And I can know the current player,
+I want to be notified of the current player's turn,
+So that I don’t miss the opportunity to make my move,
+And know whose turn it is.
 ```
 
-- Highlight the active player's pawn and notify them.
+- Highlight the current player's pawn.
 
 ### ✨ Move Highlights
 
 ```
 As a player,
-I want to see all possible destinations from my position,
-So that I can select my destination.
+I want all the possible destinations to be highlighted from my position,
+So that I can select the destination to move.
 ```
 
 ### 🎫 Ticket Selection
 
 ```
 As a player,
-I want to see all the valid tickets,
-So that I can choose a ticket after selecting a destination.
+I want to see the possible tickets,
+So that I can select the ticket for the selected destination.
 ```
 
 ### 👥 View Players
 
 ```
 As a player,
-I want to see all player's info,
-So that I can strategize accordingly.
+I want to be able to view all the players' info,
+So that I can plan the strategy.
 ```
 
 ### 🕵️ Mr. X’s Reveal
 
 ```
 As a detective,
-I want to see Mr. X’s location on reveal turns,
-So that I can track him.
+I want to see the position of Mr. X,
+So that I can catch him.
 ```
 
-- Reveal Mr. X’s position at designated turns.
-
-### 💬 [Optional] In-Game Chat
-
-```
-As a player,
-I want to communicate with others in-game,
-So that we can coordinate and chat.
-```
+- Show Mr. X’s location only on reveal turns.
 
 ---
 
-### 🎫 Player Move
+## 🕶️ Mr. X’s Move
+
+### 🎫 Standard, Secret & Double Moves
 
 ```
 As Mr. X,
-I want to use standard transport tickets,
-So that I can move around the map.
+I want to use secret ticket,
+So that I can hide what transport I used.
 ```
-
----
-
-## 🕵️ Mr. X’s Moves
-
-### 🎫 Secret Ticket
 
 ```
 As Mr. X,
-I want to use a secret ticket,
-So that I can hide my transport method.
+I want to use 2x ticket,
+So that I can travel twice in a single turn.
 ```
 
-### 🚀 Double Move
-
-```
-As Mr. X,
-I want to use a 2x ticket,
-So that I can travel twice in single turn.
-```
+- Allow Mr. X to use standard, secret, or double move tickets.
 
 ---
 
@@ -200,24 +180,24 @@ So that I can travel twice in single turn.
 
 ```
 As a player,
-I want to be notified when Mr. X is caught,
-So that I can know the detectives has won.
+I want to be notified that Mr. X is caught,
+So that I can know the detectives won.
 ```
 
 ### ⏱️ 24 Rounds Passed
 
 ```
 As a player,
-I want to know when 24 rounds are over,
-So that I can know Mr. X has won.
+I want to see 24 Mr. X rounds completed,
+So that I can know Mr. X won.
 ```
 
 ### ❌ Detectives Trapped
 
 ```
 As a player,
-I want to know when detectives can't move,
-So that I can know Mr. X has won.
+I want to see when no detectives can move,
+So that I can know Mr. X won.
 ```
 
 ---
@@ -227,33 +207,72 @@ So that I can know Mr. X has won.
 ### 📜 Reveal Mr. X’s Travel Log
 
 ```
-As a detective,
+As a player,
 I want to see Mr. X's travel logs,
-So that I can know where he travelled throughout the game.
+So that I can know where all he moved.
 ```
 
 ### 🏆 Show Winner
 
 ```
 As a player,
-I want to see who won the game,
-So that I can know the result.
+I want to see the winner banner,
+So that I can know who won.
 ```
 
-- Optional: Show ticket usage and other stats.
+---
+
+## 💬 Game Chat [Optional]
+
+```
+As a player,
+I want to communicate with other players in the game,
+So that we can coordinate and chat while playing.
+```
 
 ---
 
 ## 🔁 Play Again [Optional]
 
-- Option to return to the lobby or replay with the same group.
-- Roles can be reshuffled or kept.
+```
+As a player,
+I want an option to play again with the same group after the game ends,
+So that we can enjoy multiple rounds without rejoining manually.
+```
+
+- Return to the lobby if not continuing.
+- Optional: To play again with the same group.
+- Optional: Roles can be reshuffled or kept as is.
 
 ---
 
 ## ⚡ Quick Match [Optional]
 
-- Instantly pair players in an available room.
-- If none available, create a new one and wait.
+```
+As a player,
+I want to quickly find a game session without needing a room ID,
+So that I can start playing right away.
+```
+
+- Automatically pair players in an available room.
+- If none exists, create a new one and wait for others.
 
 ---
+
+## 👥 Number of Players [Optional]
+
+```
+As a host,
+I want to choose the number of players before starting the game,
+So that I can control how many people can join the session.
+```
+
+---
+
+## 🎫 Ticket Usage Statistics [Optional]
+
+```
+As a player,
+I want to see how many tickets each player used,
+So that I can analyze gameplay and strategy after the game ends.
+```
