@@ -1,4 +1,8 @@
+<div align="center">
+
 # 🎩 Scotland Yard Game Stories
+
+</div>
 
 ---
 

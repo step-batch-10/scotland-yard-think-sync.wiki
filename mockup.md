@@ -1,4 +1,8 @@
+<div align="center">
+
 # Mockups
+
+</div>
 
 ## Landing page:
 
