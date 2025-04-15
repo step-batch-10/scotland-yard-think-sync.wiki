@@ -1,7 +1,7 @@
 # Scotland Yard – Official Rulebook
 
 
-<img src="./public/assets/images/scotland-yard-bg-image.png" alt="Scotland Yard Board" height="500" />
+<img src="./images/scotland-yard-bg-image.png" alt="Scotland Yard Board" height="500" />
 
 
 ## Objective
