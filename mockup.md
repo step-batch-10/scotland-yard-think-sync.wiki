@@ -1,57 +1,57 @@
 # Mockups
 
-## Landing page
+## Landing page:
 
 ![ Home page ](./images/home.png)
 
 On clicking play--
 
-## LOGIN
+## LOGIN:
 
 ![ login ](./images/login.png)
 On clicking login--
 
-## LOBBY
+## LOBBY:
 
 ![ lobby ](./images/lobby.png)
 On clicking host--
 
-## After Hosting game
+## After Hosting game:
 
 ![waiting](./images/waiting.png)
 
-## Join game
+## Join game:
 
 ![join game](./images/joinGame.png)
 
-## Intial game view
+## Intial game view:
 
 ![intial game](./images/intialGame.png)
 
 On clicking player profile--
 
-## Player panel
+## Player panel:
 
 ![player panel](./images/playerPanel.png)
 
 On clicking on mr.X--
 
-## Mr.x panel
+## Mr.x panel:
 
 ![mr.x panel](./images/Mrx-panel.png)
 
-## Highlighting current player
+## Highlighting current player:
 
 ![highlight current player](./images/currentPlayer.png)
 
-## Highlighting possible stations
+## Highlighting possible stations:
 
 ![highlet stations](./images/stations.png)
 
-## Highlighting Possible paths
+## Highlighting Possible paths:
 
 ![highlet paths](./images/paths.png)
 
-## Highlighting recent reveled location of Mr.x
+## Highlighting recent reveled location of Mr.x:
 
 ![highlight ](./images/mrx.png)
