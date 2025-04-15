@@ -22,27 +22,27 @@ On clicking host--
 
 ## Join game:
 
-![join game](./images/joinGame.png)
+![join game](./images/join_game.png)
 
 ## Intial game view:
 
-![intial game](./images/intialGame.png)
+![intial game](./images/intial_game.png)
 
 On clicking player profile--
 
 ## Player panel:
 
-![player panel](./images/playerPanel.png)
+![player panel](./images/player_panel.png)
 
 On clicking on mr.X--
 
 ## Mr.x panel:
 
-![mr.x panel](./images/Mrx-panel.png)
+![mr.x panel](./images/Mrx_panel.png)
 
 ## Highlighting current player:
 
-![highlight current player](./images/currentPlayer.png)
+![highlight current player](./images/current_player.png)
 
 ## Highlighting possible stations:
 

@@ -160,15 +160,17 @@ So that we can coordinate and chat.
 
 ---
 
-## 🕵️ Mr. X’s Moves
-
-### 🎫 Standard Ticket
+### 🎫 Player Move
 
 ```
 As Mr. X,
 I want to use standard transport tickets,
 So that I can move around the map.
 ```
+
+---
+
+## 🕵️ Mr. X’s Moves
 
 ### 🎫 Secret Ticket
 
