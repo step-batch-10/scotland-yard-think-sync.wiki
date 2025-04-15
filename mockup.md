@@ -16,13 +16,13 @@ On clicking login--
 ![ lobby ](./images/lobby.png)
 On clicking host--
 
-## After Hosting game:
-
-![waiting](./images/waiting.png)
-
 ## Join game:
 
 ![join game](./images/join_game.png)
+
+## After Hosting game:
+
+![waiting](./images/waiting.png)
 
 ## Intial game view:
 
