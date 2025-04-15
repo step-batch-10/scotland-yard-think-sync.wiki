@@ -1,10 +1,10 @@
-# Game_Flow
+# Game Flow
 
-## main
+## Main
 
 ![ main flow ](./images/main.png)
 
-## main_lobby
+## Main Lobby
 
 ![ main lobby ](./images/main_lobby.png)
 
