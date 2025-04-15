@@ -1,7 +1,5 @@
 <h1 style="text-align: center; font-size: 2.5em; margin-bottom: 0.5em;">🎮 Game Flow</h1>
 
----
-
 ## 🚀 Main Flow
 
 <div align="center">
