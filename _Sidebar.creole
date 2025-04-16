@@ -2,7 +2,7 @@ SCOTLAND YARD
 # [[Home|Home]]
 # [[How To Play|How To Play]]
 # [[Flow Charts|Flow Charts]]
-# [[mockup|mockup]]
-# [[stories|stories]]
+# [[Mockup|Mockup]]
+# [[Stories|Stories]]
 # Models
   ## [[Player Registry | Player Registry]]
