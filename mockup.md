@@ -52,10 +52,6 @@ On clicking on mr.X--
 
 ![highlet stations](./images/stations.png)
 
-## Highlighting Possible paths:
-
-![highlet paths](./images/paths.png)
-
 ## Highlighting recent reveled location of Mr.x:
 
 ![highlight ](./images/mrx.png)
