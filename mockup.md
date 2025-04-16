@@ -20,15 +20,15 @@ On clicking login--
 ![ lobby ](./images/lobby.png)
 On clicking host--
 
-## Join game:
-
-![join game](./images/join_game.png)
-
 ## After Hosting game:
 
 ![waiting](./images/waiting.png)
 
-## Intial game view:
+## Join game:
+
+![join game](./images/join_game.png)
+
+## Intial view of game:
 
 ![intial game](./images/intial_game.png)
 
@@ -59,3 +59,7 @@ On clicking on mr.X--
 ## Highlighting recent reveled location of Mr.x:
 
 ![highlight ](./images/mrx.png)
+
+## winner:
+
+![winner](./images/winner.png)
