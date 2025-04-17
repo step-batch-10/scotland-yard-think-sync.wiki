@@ -4,12 +4,6 @@
 
 </div>
 
-## Landing page:
-
-![ Home page ](./images/home.png)
-
-On clicking play--
-
 ## LOGIN:
 
 ![ login ](./images/login.png)
@@ -22,40 +16,40 @@ On clicking host--
 
 ## After Hosting game:
 
-![waiting](./images/waiting.png)
+![waiting](./images/waiting.jpeg)
 
 ## Join game:
 
-![join game](./images/join_game.png)
+![join game](./images/join.jpeg)
 
 ## Intial view of game:
 
-![intial game](./images/intial_game.png)
+![intial game](./images/initial_view.jpeg)
 
 On clicking player profile--
 
 ## Player panel:
 
-![player panel](./images/player_panel.png)
+![player panel](./images/player_panel.jpeg)
 
 On clicking on mr.X--
 
 ## Mr.x panel:
 
-![mr.x panel](./images/Mrx_panel.png)
+![mr.x panel](./images/mrx_panel.jpeg)
 
 ## Highlighting current player:
 
-![highlight current player](./images/current_player.png)
+![highlight current player](./images/current_player.jpeg)
 
 ## Highlighting possible stations:
 
-![highlet stations](./images/stations.png)
+![highlet stations](./images/stations.jpeg)
 
 ## Highlighting recent reveled location of Mr.x:
 
-![highlight ](./images/mrx.png)
+![highlight ](./images/MrX_location.jpeg)
 
 ## winner:
 
-![winner](./images/winner.png)
+![winner](./images/winner.jpeg)
