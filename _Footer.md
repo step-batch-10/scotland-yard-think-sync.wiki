@@ -1,3 +1,3 @@
 <h1>SCOTLAND YARD</h1>
 
-<p><i>- by Think Sync</i></p>
+<h2><i>- by Think Sync</i></h2>
