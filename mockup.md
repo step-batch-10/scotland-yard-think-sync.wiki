@@ -53,3 +53,5 @@ On clicking on mr.X--
 ## winner:
 
 ![winner](./images/winner.jpeg)
+
+![Footer](images/footer.png)

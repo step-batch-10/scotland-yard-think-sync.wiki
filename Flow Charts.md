@@ -27,3 +27,5 @@
 <div align="center">
   <img src="./images/game_over.png" alt="Game Over" width="600" style="border-radius: 12px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);" />
 </div>
+
+![Footer](images/footer.png)
