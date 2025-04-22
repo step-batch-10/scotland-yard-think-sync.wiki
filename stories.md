@@ -276,5 +276,3 @@ As a player,
 I want to see how many tickets each player used,
 So that I can analyze gameplay and strategy after the game ends.
 ```
-
-![Footer](images/footer.png)

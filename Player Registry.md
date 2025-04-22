@@ -10,5 +10,3 @@
 - `getPlayer` returns given player stats
 - `isPlayerRegistered` returns if the player registered or not
 - `removePlayer` removes a registered player
-
-![Footer](images/footer.png)

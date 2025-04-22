@@ -103,5 +103,3 @@
 - Detectives cannot share locations with each other.
 - Mr. X cannot move into a space currently occupied by a detective.
 - All players must follow valid transportation lines when moving.
-
-![Footer](images/footer.png)
